@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ora Lounge | Premium Veg Dining & Live Music in Meerut</title>
+    <meta name="description" content="Stylish veg-only lounge with modern interiors, live music weekends, and a wide multi-cuisine menu in Meerut Cantt.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="https://i.ibb.co/3nhtXwz/1000062053.jpg">
+    
+    <!-- Google Fonts: Playfair Display (Headings) + Outfit (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (v4) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+    <style>
+        /* Custom Variables & Utilities */
+        :root {
+            --bg-color: #F9F8F6;
+            --text-dark: #1A1A1A;
+            --accent-gold: #D4AF37;
+            --accent-green: #2E7D32;
+        }
+        
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        /* Layout Breaking Element */
+        .break-layout {
+            position: relative;
+        }
+        .break-layout::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            bottom: 20px;
+            left: 20px;
+            background-color: #ECEAE4;
+            z-index: -1;
+            border-radius: 8px;
+        }
+
+        /* Motif Styling */
+        .brand-motif {
+            color: var(--accent-gold);
+            display: inline-block;
+            animation: pulse-slow 4s infinite alternate;
+        }
+        
+        @keyframes pulse-slow {
+            0% { transform: scale(0.95); opacity: 0.8; }
+            100% { transform: scale(1.05); opacity: 1; }
+        }
+
+        /* Hide scrollbar for gallery */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="antialiased relative pb-16 md:pb-0">
+
+    <!-- Motif SVG Definition (Hidden) -->
+    <svg width="0" height="0" class="hidden">
+        <symbol id="star-motif" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z" fill="currentColor"/>
+        </symbol>
+    </svg>
+
+    <!-- 1. Sticky Header -->
+    <header class="fixed top-0 w-full bg-[#F9F8F6]/95 backdrop-blur-md z-40 border-b border-gray-200 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo with Image -->
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-[#D4AF37] shadow-md">
+                        <img src="https://i.ibb.co/3nhtXwz/1000062053.jpg" alt="Ora Lounge Logo" class="w-full h-full object-cover">
+                    </div>
+                    <div>
+                        <a href="#" class="font-serif text-2xl font-bold tracking-tight text-[#1A1A1A] block leading-none">Ora Lounge</a>
+                        <p class="text-[10px] text-[#D4AF37] tracking-wider uppercase">Premium Veg Dining</p>
+                    </div>
+                </div>
+                
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex space-x-8 items-center">
+                    <a href="#menu" class="text-gray-700 hover:text-[#D4AF37] font-medium transition-colors">Menu</a>
+                    <a href="#about" class="text-gray-700 hover:text-[#D4AF37] font-medium transition-colors">Story</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-[#D4AF37] font-medium transition-colors">Gallery</a>
+                    <a href="#contact" class="text-gray-700 hover:text-[#D4AF37] font-medium transition-colors">Location</a>
+                </nav>
+                
+                <!-- Desktop CTAs -->
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="tel:+918273279696" class="text-[#1A1A1A] border-2 border-[#1A1A1A] hover:bg-[#1A1A1A] hover:text-white px-5 py-2.5 rounded-sm font-medium transition-all flex items-center gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                        Call Us
+                    </a>
+                    <a href="https://wa.me/918273279696?text=Hi%20Ora%20Lounge%2C%20I%20would%20like%20to%20book%20a%20table%20or%20place%20an%20order." target="_blank" class="bg-[#1A1A1A] text-white hover:bg-[#333] px-5 py-2.5 rounded-sm font-medium transition-all shadow-md flex items-center gap-2">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                        WhatsApp
+                    </a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-black focus:outline-none p-2">
+                        <svg class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-lg">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="#menu" class="block px-3 py-3 text-base font-medium text-gray-800 hover:bg-gray-50 border-b border-gray-50">Menu</a>
+                <a href="#about" class="block px-3 py-3 text-base font-medium text-gray-800 hover:bg-gray-50 border-b border-gray-50">Story</a>
+                <a href="#gallery" class="block px-3 py-3 text-base font-medium text-gray-800 hover:bg-gray-50 border-b border-gray-50">Gallery</a>
+                <a href="#contact" class="block px-3 py-3 text-base font-medium text-gray-800 hover:bg-gray-50">Location</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="pt-28 pb-16 md:pt-40 md:pb-24 overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                
+                <!-- Hero Content -->
+                <div class="w-full lg:w-1/2 flex flex-col items-start text-left z-10">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EAE7DF] text-[#1A1A1A] text-sm font-medium mb-6">
+                        <svg class="w-4 h-4 brand-motif" viewBox="0 0 24 24"><use href="#star-motif"></use></svg>
+                        Meerut Cantt's Premier Destination
+                    </div>
+                    
+                    <h1 class="font-serif text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.1] text-[#1A1A1A] mb-6">
+                        Premium Veg Dining With <span class="italic text-[#D4AF37]">Live Music Vibes</span>
+                    </h1>
+                    
+                    <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-lg leading-relaxed">
+                        Experience a stylish lounge setting featuring a multi-cuisine menu, signature mocktails, and an unforgettable family atmosphere.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row w-full sm:w-auto gap-4">
+                        <a href="https://wa.me/918273279696?text=Hello%20Ora%20Lounge%2C%20I%20want%20to%20reserve%20a%20table%20for%20today." target="_blank" class="bg-[#1A1A1A] text-white hover:bg-[#333] px-8 py-4 rounded-sm font-medium text-lg transition-all shadow-lg flex justify-center items-center gap-2 w-full sm:w-auto">
+                            Reserve a Table
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </a>
+                        <a href="tel:+918273279696" class="bg-transparent text-[#1A1A1A] border-2 border-[#1A1A1A] hover:bg-gray-50 px-8 py-4 rounded-sm font-medium text-lg transition-all flex justify-center items-center gap-2 w-full sm:w-auto">
+                            Call 082732 79696
+                        </a>
+                    </div>
+                    
+                    <div class="mt-8 flex items-center gap-4 text-sm font-medium text-gray-500">
+                        <div class="flex -space-x-2">
+                            <div class="w-8 h-8 rounded-full bg-gray-300 border-2 border-[#F9F8F6] flex items-center justify-center text-xs text-white bg-[#D4AF37]">★</div>
+                            <div class="w-8 h-8 rounded-full bg-gray-300 border-2 border-[#F9F8F6] flex items-center justify-center text-xs text-white bg-[#D4AF37]">★</div>
+                            <div class="w-8 h-8 rounded-full bg-gray-300 border-2 border-[#F9F8F6] flex items-center justify-center text-xs text-white bg-[#D4AF37]">★</div>
+                        </div>
+                        <span>4.6★ Rating • 1900+ Happy Guests</span>
+                    </div>
+                </div>
+                
+                <!-- Hero Image (Asymmetric) -->
+                <div class="w-full lg:w-1/2 relative mt-10 lg:mt-0">
+                    <div class="break-layout absolute -inset-4 md:-inset-8 bg-[#EAE7DF] rounded-xl z-0 transform translate-x-4 translate-y-4"></div>
+                    <img src="https://i.ibb.co/3nhtXwz/1000062053.jpg" alt="Ora Lounge Interior and Ambiance" class="relative z-10 w-full h-[400px] md:h-[600px] object-cover rounded-xl shadow-2xl" loading="eager">
+                    
+                    <!-- Floating Badge -->
+                    <div class="absolute -bottom-6 -left-6 md:-left-12 bg-white p-4 md:p-6 rounded-xl shadow-xl z-20 flex items-center gap-4 border border-gray-100">
+                        <div class="w-12 h-12 bg-[#2E7D32]/10 rounded-full flex items-center justify-center text-[#2E7D32]">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        </div>
+                        <div>
+                            <p class="font-serif font-bold text-xl text-[#1A1A1A]">100% Pure Veg</p>
+                            <p class="text-sm text-gray-500">Uncompromising quality</p>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Trust Strip -->
+    <section class="bg-[#1A1A1A] text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 divide-x divide-gray-700/50">
+                <div class="text-center px-4">
+                    <p class="font-serif text-3xl md:text-4xl font-bold text-[#D4AF37] mb-2">1,900+</p>
+                    <p class="text-sm md:text-base text-gray-300 tracking-wide uppercase">Google Reviews</p>
+                </div>
+                <div class="text-center px-4">
+                    <p class="font-serif text-3xl md:text-4xl font-bold text-[#D4AF37] mb-2">4-6</p>
+                    <p class="text-sm md:text-base text-gray-300 tracking-wide uppercase">Years of Legacy</p>
+                </div>
+                <div class="text-center px-4">
+                    <p class="font-serif text-3xl md:text-4xl font-bold text-[#D4AF37] mb-2">Multi</p>
+                    <p class="text-sm md:text-base text-gray-300 tracking-wide uppercase">Cuisine Menu</p>
+                </div>
+                <div class="text-center px-4">
+                    <p class="font-serif text-3xl md:text-4xl font-bold text-[#D4AF37] mb-2">Live</p>
+                    <p class="text-sm md:text-base text-gray-300 tracking-wide uppercase">Weekend Music</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Services / Products -->
+    <section id="menu" class="py-20 md:py-28 bg-[#F9F8F6]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <svg class="w-8 h-8 mx-auto brand-motif mb-4" viewBox="0 0 24 24"><use href="#star-motif"></use></svg>
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-[#1A1A1A] mb-4">Signature Offerings</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">From rich North Indian curries to authentic Chinese starters and Italian pastas, discover the flavors our guests love most.</p>
+            </div>
+            
+            <!-- Featured Menu Images -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
+                <img src="https://i.ibb.co/1Yzr45Dy/1000062054.jpg" alt="Ora Lounge Dish" class="w-full h-32 object-cover rounded-lg shadow-sm" loading="lazy">
+                <img src="https://i.ibb.co/P0MBLwV/1000062071.jpg" alt="Ora Lounge Food Item" class="w-full h-32 object-cover rounded-lg shadow-sm" loading="lazy">
+                <img src="https://i.ibb.co/WWMJXTDK/1000062070.jpg" alt="Ora Lounge Cuisine" class="w-full h-32 object-cover rounded-lg shadow-sm" loading="lazy">
+                <img src="https://i.ibb.co/ZzqtFM7j/1000062074.jpg" alt="Ora Lounge Special" class="w-full h-32 object-cover rounded-lg shadow-sm" loading="lazy">
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow border border-gray-100 flex flex-col h-full group">
+                    <div class="p-8 flex-grow">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-bold text-[#1A1A1A] group-hover:text-[#D4AF37] transition-colors">Paneer Tikka Masala</h3>
+                            <span class="text-sm font-semibold text-[#2E7D32] bg-[#2E7D32]/10 px-2 py-1 rounded">Bestseller</span>
+                        </div>
+                        <p class="text-gray-600 mb-6">Our signature rich and creamy tomato gravy with charcoal-smoked paneer cubes. A true North Indian classic.</p>
+                        <p class="font-medium text-lg text-[#1A1A1A]">₹350 <span class="text-sm text-gray-400 font-normal">approx</span></p>
+                    </div>
+                    <div class="px-8 pb-8 pt-2">
+                        <a href="https://wa.me/918273279696?text=Hi%20Ora%20Lounge%2C%20I%20would%20like%20to%20order%20the%20Paneer%20Tikka%20Masala." target="_blank" class="block w-full text-center py-3 px-4 bg-gray-50 text-[#1A1A1A] font-medium rounded-sm border border-gray-200 hover:bg-[#D4AF37] hover:text-white hover:border-[#D4AF37] transition-all">Order on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow border border-gray-100 flex flex-col h-full group">
+                    <div class="p-8 flex-grow">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-bold text-[#1A1A1A] group-hover:text-[#D4AF37] transition-colors">Paneer Tikka Pizza</h3>
+                            <span class="text-sm font-semibold text-gray-600 bg-gray-100 px-2 py-1 rounded">11 Inches</span>
+                        </div>
+                        <p class="text-gray-600 mb-6">The perfect fusion. Hand-tossed crust topped with generous tandoori paneer chunks, crisp veggies, and melting cheese.</p>
+                        <p class="font-medium text-lg text-[#1A1A1A]">₹420 <span class="text-sm text-gray-400 font-normal">approx</span></p>
+                    </div>
+                    <div class="px-8 pb-8 pt-2">
+                        <a href="https://wa.me/918273279696?text=Hi%20Ora%20Lounge%2C%20I%20would%20like%20to%20order%20the%20Paneer%20Tikka%20Pizza." target="_blank" class="block w-full text-center py-3 px-4 bg-gray-50 text-[#1A1A1A] font-medium rounded-sm border border-gray-200 hover:bg-[#D4AF37] hover:text-white hover:border-[#D4AF37] transition-all">Order on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow border border-gray-100 flex flex-col h-full group">
+                    <div class="p-8 flex-grow">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-bold text-[#1A1A1A] group-hover:text-[#D4AF37] transition-colors">Tandoori Platter</h3>
+                            <span class="text-sm font-semibold text-gray-600 bg-gray-100 px-2 py-1 rounded">For Sharing</span>
+                        </div>
+                        <p class="text-gray-600 mb-6">An assorted platter featuring our finest kebabs, tikkas, and roasted delicacies straight from the clay oven.</p>
+                        <p class="font-medium text-lg text-[#1A1A1A]">₹550 <span class="text-sm text-gray-400 font-normal">approx</span></p>
+                    </div>
+                    <div class="px-8 pb-8 pt-2">
+                        <a href="https://wa.me/918273279696?text=Hi%20Ora%20Lounge%2C%20I%20would%20like%20to%20order%20the%20Tandoori%20Platter." target="_blank" class="block w-full text-center py-3 px-4 bg-gray-50 text-[#1A1A1A] font-medium rounded-sm border border-gray-200 hover:bg-[#D4AF37] hover:text-white hover:border-[#D4AF37] transition-all">Order on WhatsApp</a>
+                    </div>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow border border-gray-100 flex flex-col h-full group">
+                    <div class="p-8 flex-grow">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-bold text-[#1A1A1A] group-hover:text-[#D4AF37] transition-colors">Alfredo Pasta</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">Penne tossed in a rich, creamy white sauce with exotic vegetables and a hint of Italian herbs and parmesan.</p>
+                        <p class="font-medium text-lg text-[#1A1A1A]">₹280 <span class="text-sm text-gray-400 font-normal">approx</span></p>
+                    </div>
+                    <div class="px-8 pb-8 pt-2">
+                        <a href="https://wa.me/918273279696?text=Hi%20Ora%20Lounge%2C%20I%20would%20like%20to%20order%20the%20Alfredo%20Pasta." target="_blank" class="block w-full text-center py-3 px-4 bg-gray-50 text-[#1A1A1A] font-medium rounded-sm border border-gray-200 hover:bg-[#D4AF37] hover:text-white hover:border-[#D4AF37] transition-all">Order on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow border border-gray-100 flex flex-col h-full group">
+                    <div class="p-8 flex-grow">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-bold text-[#1A1A1A] group-hover:text-[#D4AF37] transition-colors">Hyderabadi Chaap Biryani</h3>
+                            <span class="text-sm font-semibold text-[#2E7D32] bg-[#2E7D32]/10 px-2 py-1 rounded">Must Try</span>
+                        </div>
+                        <p class="text-gray-600 mb-6">Aromatic basmati rice slow-cooked with tender soya chaap and traditional Nizam spices in a sealed pot.</p>
+                        <p class="font-medium text-lg text-[#1A1A1A]">₹320 <span class="text-sm text-gray-400 font-normal">approx</span></p>
+                    </div>
+                    <div class="px-8 pb-8 pt-2">
+                        <a href="https://wa.me/918273279696?text=Hi%20Ora%20Lounge%2C%20I%20would%20like%20to%20order%20the%20Hyderabadi%20Chaap%20Biryani." target="_blank" class="block w-full text-center py-3 px-4 bg-gray-50 text-[#1A1A1A] font-medium rounded-sm border border-gray-200 hover:bg-[#D4AF37] hover:text-white hover:border-[#D4AF37] transition-all">Order on WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow border border-gray-100 flex flex-col h-full group">
+                    <div class="p-8 flex-grow">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-2xl font-bold text-[#1A1A1A] group-hover:text-[#D4AF37] transition-colors">Ora Chilli Guava</h3>
+                            <span class="text-sm font-semibold text-gray-600 bg-gray-100 px-2 py-1 rounded">Mocktail</span>
+                        </div>
+                        <p class="text-gray-600 mb-6">Our signature refreshing drink. Sweet and tangy guava juice perfectly balanced with a rim of spicy masala.</p>
+                        <p class="font-medium text-lg text-[#1A1A1A]">₹180 <span class="text-sm text-gray-400 font-normal">approx</span></p>
+                    </div>
+                    <div class="px-8 pb-8 pt-2">
+                        <a href="https://wa.me/918273279696?text=Hi%20Ora%20Lounge%2C%20I%20would%20like%20to%20know%20more%20about%20your%20mocktails." target="_blank" class="block w-full text-center py-3 px-4 bg-gray-50 text-[#1A1A1A] font-medium rounded-sm border border-gray-200 hover:bg-[#D4AF37] hover:text-white hover:border-[#D4AF37] transition-all">Order on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="https://wa.me/918273279696?text=Hi%20Ora%20Lounge%2C%20please%20send%20me%20your%20full%20menu." target="_blank" class="inline-flex items-center gap-2 font-serif text-lg text-[#1A1A1A] border-b-2 border-[#D4AF37] pb-1 hover:text-[#D4AF37] transition-colors">
+                    Request Full Menu via WhatsApp <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. About (Owner Story) -->
+    <section id="about" class="py-20 md:py-28 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-24">
+                
+                <div class="w-full md:w-1/2 break-layout">
+                    <div class="bg-[#1A1A1A] p-10 md:p-14 rounded-xl text-white relative z-10 shadow-2xl">
+                        <svg class="w-10 h-10 text-[#D4AF37] mb-6 opacity-50" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+                        
+                        <div class="space-y-6 text-gray-300 text-lg leading-relaxed font-light">
+                            <p>
+                                "Welcome to Ora Lounge. A few years ago, when we opened our doors, we noticed that Meerut Cantt needed a place where families could enjoy a truly premium dining experience without compromising on the purity of 100% vegetarian food."
+                            </p>
+                            <p>
+                                "Inspired by my grandfather's love for grand, celebratory feasts and a passion for modern aesthetics, we designed this space to feel festive yet cozy. Our neon lighting, modern interiors, and weekend live music are all carefully curated to make your evenings special."
+                            </p>
+                            <p>
+                                "Whether you're here for a family dinner, an anniversary, or just craving our famous Paneer Tikka, my team and I are dedicated to serving you with warmth and dignity."
+                            </p>
+                        </div>
+                        
+                        <div class="mt-10 flex items-center gap-4">
+                            <div class="w-14 h-14 rounded-full overflow-hidden border-2 border-[#D4AF37]">
+                                <img src="https://i.ibb.co/3nhtXwz/1000062053.jpg" alt="Ora Lounge" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <p class="font-serif font-bold text-xl">The Founder</p>
+                                <p class="text-[#D4AF37] text-sm tracking-wider uppercase">Ora Lounge Family</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="w-full md:w-1/2 pt-8 md:pt-0">
+                    <svg class="w-6 h-6 brand-motif mb-4" viewBox="0 0 24 24"><use href="#star-motif"></use></svg>
+                    <h2 class="font-serif text-4xl md:text-5xl font-bold text-[#1A1A1A] mb-8">Why Dine With Us?</h2>
+                    
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-4">
+                            <div class="w-6 h-6 rounded-full bg-[#D4AF37]/20 text-[#D4AF37] flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-[#1A1A1A] text-xl">Pure Vegetarian Kitchen</h4>
+                                <p class="text-gray-600 mt-1">Strict adherence to pure veg preparation, perfect for families and religious gatherings.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="w-6 h-6 rounded-full bg-[#D4AF37]/20 text-[#D4AF37] flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-[#1A1A1A] text-xl">Premium Modern Ambiance</h4>
+                                <p class="text-gray-600 mt-1">Stylish interiors with tasteful neon accents and a decorative ceiling.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="w-6 h-6 rounded-full bg-[#D4AF37]/20 text-[#D4AF37] flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-[#1A1A1A] text-xl">Live Weekend Music</h4>
+                                <p class="text-gray-600 mt-1">Elevate your dining experience with soulful live performances every weekend.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="w-6 h-6 rounded-full bg-[#D4AF37]/20 text-[#D4AF37] flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-[#1A1A1A] text-xl">Multi-Cuisine Mastery</h4>
+                                <p class="text-gray-600 mt-1">From authentic Dal Makhani to perfectly tossed Arrabiata Pasta and Dimsums.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Gallery -->
+    <section id="gallery" class="py-20 bg-[#F9F8F6]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                <div>
+                    <svg class="w-6 h-6 brand-motif mb-3" viewBox="0 0 24 24"><use href="#star-motif"></use></svg>
+                    <h2 class="font-serif text-4xl md:text-5xl font-bold text-[#1A1A1A]">Our Ambiance</h2>
+                </div>
+                <a href="https://wa.me/918273279696?text=Hi%20Ora%20Lounge%2C%20can%20you%20share%20more%20pictures%20of%20the%20seating%20area%3F" target="_blank" class="text-[#D4AF37] font-medium hover:text-[#1A1A1A] transition-colors">See more on WhatsApp →</a>
+            </div>
+            
+            <!-- Varied Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="col-span-2 row-span-2">
+                    <img src="https://i.ibb.co/nsQ07wNX/1000062069.jpg" alt="Ora Lounge Interior" class="w-full h-full object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow" loading="lazy">
+                </div>
+                <img src="https://i.ibb.co/TD69YWc4/1000062067.jpg" alt="Ora Lounge Ambiance" class="w-full h-56 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow" loading="lazy">
+                <img src="https://i.ibb.co/tPnCnQS2/1000062066.jpg" alt="Ora Lounge Seating" class="w-full h-56 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow" loading="lazy">
+                <img src="https://i.ibb.co/HLhWSvVv/1000062065.jpg" alt="Ora Lounge Decor" class="w-full h-56 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow" loading="lazy">
+                <img src="https://i.ibb.co/4Z07gVZ6/1000062064.jpg" alt="Ora Lounge Dining" class="w-full h-56 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow" loading="lazy">
+                <img src="https://i.ibb.co/fVwcZdxL/1000062063.jpg" alt="Ora Lounge Food" class="w-full h-64 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow" loading="lazy">
+                <img src="https://i.ibb.co/Zpz67KjH/1000062062.jpg" alt="Ora Lounge Dishes" class="w-full h-64 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow" loading="lazy">
+                <img src="https://i.ibb.co/b5qvhZd9/1000062061.jpg" alt="Ora Lounge Menu Item" class="w-full h-64 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow" loading="lazy">
+                <img src="https://i.ibb.co/fVShQLsf/1000062060.jpg" alt="Ora Lounge Specialty" class="w-full h-64 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow" loading="lazy">
+                <div class="col-span-2">
+                    <img src="https://i.ibb.co/spm8cM2R/1000062059.jpg" alt="Ora Lounge Atmosphere" class="w-full h-64 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow" loading="lazy">
+                </div>
+                <img src="https://i.ibb.co/wFdnb99Z/1000062058.jpg" alt="Ora Lounge Experience" class="w-full h-56 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow" loading="lazy">
+                <img src="https://i.ibb.co/FFCKcYK/1000062055.jpg" alt="Ora Lounge Cuisine" class="w-full h-56 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Testimonials -->
+    <section class="py-20 md:py-28 bg-[#1A1A1A] text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold mb-4">Word of Mouth</h2>
+                <p class="text-gray-400 mb-8">Loved by over 1,900 guests in Meerut.</p>
+                <div class="flex justify-center gap-2 mb-8">
+                    <img src="https://i.ibb.co/60J8vVG4/1000062072.jpg" alt="Happy Guest" class="w-16 h-16 rounded-full object-cover border-2 border-[#D4AF37]" loading="lazy">
+                    <img src="https://i.ibb.co/n8jHjkPR/1000062073.jpg" alt="Happy Guest" class="w-16 h-16 rounded-full object-cover border-2 border-[#D4AF37]" loading="lazy">
+                    <img src="https://i.ibb.co/V00Ls70v/1000062075.jpg" alt="Happy Guest" class="w-16 h-16 rounded-full object-cover border-2 border-[#D4AF37]" loading="lazy">
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-[#242424] p-8 rounded-xl border border-gray-800">
+                    <div class="flex gap-1 mb-4 text-[#D4AF37]">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    </div>
+                    <p class="font-serif text-lg italic text-gray-300 mb-6">"The Paneer Lababdar was incredible. Perfect ambiance for my parents' anniversary. The staff was very polite and the mocktails were a hit!"</p>
+                    <div>
+                        <p class="font-bold text-white">Rahul Verma</p>
+                        <p class="text-sm text-gray-500">Jawahar Quarters, Meerut</p>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-[#242424] p-8 rounded-xl border border-gray-800">
+                    <div class="flex gap-1 mb-4 text-[#D4AF37]">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    </div>
+                    <p class="font-serif text-lg italic text-gray-300 mb-6">"Weekend live music makes it so special. Best Ora Chilli Guava in Meerut! It's our go-to place every Sunday evening."</p>
+                    <div>
+                        <p class="font-bold text-white">Priya Sharma</p>
+                        <p class="text-sm text-gray-500">Lal Kurti, Meerut Cantt</p>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-[#242424] p-8 rounded-xl border border-gray-800">
+                    <div class="flex gap-1 mb-4 text-[#D4AF37]">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    </div>
+                    <p class="font-serif text-lg italic text-gray-300 mb-6">"Loved the fusion menu. Their Paneer Tikka Pizza is a must-try. Fast service even on a busy Sunday. Highly recommended for families."</p>
+                    <div>
+                        <p class="font-bold text-white">Amit Singh</p>
+                        <p class="text-sm text-gray-500">Boundary Rd, Meerut</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Pricing / Menu Highlights -->
+    <section class="py-20 bg-[#F9F8F6]">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <svg class="w-6 h-6 mx-auto brand-motif mb-3" viewBox="0 0 24 24"><use href="#star-motif"></use></svg>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-[#1A1A1A]">Average Pricing</h2>
+                <p class="text-gray-500 mt-2">Transparent pricing for premium quality. ₹200–₹600 per person.</p>
+            </div>
+            
+            <div class="bg-white p-8 md:p-12 rounded-xl shadow-sm border border-gray-100">
+                <ul class="space-y-4">
+                    <li class="flex items-center justify-between py-2 border-b border-gray-100 last:border-0">
+                        <span class="font-serif text-lg md:text-xl text-[#1A1A1A]">Soups & Starters (Dimsum, Spring Rolls)</span>
+                        <span class="font-medium text-gray-600">₹150 - ₹280</span>
+                    </li>
+                    <li class="flex items-center justify-between py-2 border-b border-gray-100 last:border-0">
+                        <span class="font-serif text-lg md:text-xl text-[#1A1A1A]">Tandoori Platters & Pizzas</span>
+                        <span class="font-medium text-gray-600">₹300 - ₹550</span>
+                    </li>
+                    <li class="flex items-center justify-between py-2 border-b border-gray-100 last:border-0">
+                        <span class="font-serif text-lg md:text-xl text-[#1A1A1A]">Main Course (Paneer, Dal, Biryani)</span>
+                        <span class="font-medium text-gray-600">₹250 - ₹450</span>
+                    </li>
+                    <li class="flex items-center justify-between py-2 border-b border-gray-100 last:border-0">
+                        <span class="font-serif text-lg md:text-xl text-[#1A1A1A]">Italian (Pasta, Lasagna, Spaghetti)</span>
+                        <span class="font-medium text-gray-600">₹250 - ₹400</span>
+                    </li>
+                    <li class="flex items-center justify-between py-2 border-b border-gray-100 last:border-0">
+                        <span class="font-serif text-lg md:text-xl text-[#1A1A1A]">Signature Mocktails</span>
+                        <span class="font-medium text-gray-600">₹150 - ₹220</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="mt-8 text-center">
+                 <p class="text-sm text-gray-500 italic">Prices are indicative. Dine-in, Takeaway & Delivery available.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Contact & Location -->
+    <section id="contact" class="py-20 border-t border-gray-200 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row gap-12">
+                
+                <div class="w-full lg:w-1/3 space-y-8">
+                    <div>
+                        <svg class="w-6 h-6 brand-motif mb-3" viewBox="0 0 24 24"><use href="#star-motif"></use></svg>
+                        <h2 class="font-serif text-3xl md:text-4xl font-bold text-[#1A1A1A] mb-4">Visit Us</h2>
+                        <p class="text-gray-600">73, Boundary Rd, opp. Crystal Palace, Lal Kurti, Jawahar Quarters, Meerut Cantt, Meerut, Uttar Pradesh 250001</p>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <h4 class="font-bold text-[#1A1A1A] mb-2">Hours</h4>
+                            <p class="text-gray-600">Daily<br>9:00 AM – 11:00 PM</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-[#1A1A1A] mb-2">Contact</h4>
+                            <p class="text-gray-600">
+                                <a href="tel:+918273279696" class="hover:text-[#D4AF37] block">082732 79696</a>
+                                <a href="mailto:oralounge2022@gmail.com" class="hover:text-[#D4AF37] block text-sm mt-1">oralounge2022@gmail.com</a>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-col gap-3">
+                        <a href="https://wa.me/918273279696?text=Hi%20Ora%20Lounge%2C%20I%20am%20looking%20for%20directions%20to%20your%20restaurant." target="_blank" class="w-full bg-[#25D366] text-white hover:bg-[#1DA851] py-3 rounded-sm font-medium text-center transition-colors shadow-sm flex justify-center items-center gap-2">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                            WhatsApp Us
+                        </a>
+                        <a href="tel:+918273279696" class="w-full bg-transparent text-[#1A1A1A] border border-[#1A1A1A] hover:bg-gray-50 py-3 rounded-sm font-medium text-center transition-colors">
+                            Call 082732 79696
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="w-full lg:w-2/3 h-80 lg:h-auto rounded-xl overflow-hidden shadow-md">
+                    <iframe 
+                        src="https://maps.google.com/maps?q=73%2C%20Boundary%20Rd%2C%20opp.%20Crystal%20Palace%2C%20Lal%20Kurti%2C%20Jawahar%20Quarters%2C%20Meerut%20Cantt%2C%20Meerut%2C%20Uttar%20Pradesh%20250001&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Footer -->
+    <footer class="bg-[#1A1A1A] text-gray-300 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6 mb-8">
+                <div class="text-center md:text-left flex items-center gap-4">
+                    <div class="w-16 h-16 rounded-full overflow-hidden border-2 border-[#D4AF37] shadow-lg">
+                        <img src="https://i.ibb.co/3nhtXwz/1000062053.jpg" alt="Ora Lounge" class="w-full h-full object-cover">
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-3xl font-bold text-white mb-1">Ora Lounge</h3>
+                        <p class="text-gray-400">Premium Veg Dining With Live Music Vibes</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <a href="#menu" class="hover:text-[#D4AF37] transition-colors">Menu</a>
+                    <a href="#about" class="hover:text-[#D4AF37] transition-colors">Story</a>
+                    <a href="#gallery" class="hover:text-[#D4AF37] transition-colors">Gallery</a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 mt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm">© <span id="current-year"></span> Ora Lounge. All rights reserved.</p>
+                <p class="text-[10px] tracking-widest text-gray-600 uppercase">BUILT WITH Amaan's Company</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky Bottom Bar -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white shadow-[0_-4px_10px_rgba(0,0,0,0.1)] p-3 flex gap-3 border-t border-gray-100">
+        <a href="tel:+918273279696" class="flex-1 flex justify-center items-center gap-2 bg-gray-100 text-[#1A1A1A] py-3 rounded-sm font-semibold border border-gray-200">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+            Call
+        </a>
+        <a href="https://wa.me/918273279696?text=Hi%20Ora%20Lounge%2C%20I%20have%20an%20inquiry." target="_blank" class="flex-1 flex justify-center items-center gap-2 bg-[#25D366] text-white py-3 rounded-sm font-semibold">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            WhatsApp
+        </a>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Set dynamic year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        const mobileLinks = menu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
